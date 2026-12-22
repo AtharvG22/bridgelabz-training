@@ -1,0 +1,444 @@
+LEVEL 1 PRACTICE PROGRAMS - ORIGINAL QUESTIONS AND JAVA SOLUTIONS
+
+Each original question is followed by its complete Java solution.
+The original question numbering, including repeated numbers, is retained.
+Save each program in a separate .java file using its class name.
+
+1. Write a program to find the age of Harry if the birth year is 2000. Assume the Current Year is 2024
+
+I/P => NONE
+
+O/P => Harry's age in 2024 is ___
+
+public class HarryAge {
+    public static void main(String[] args) {
+        int birthYear = 2000;
+        int currentYear = 2024;
+
+        int age = currentYear - birthYear;
+
+        System.out.println("Harry's age in 2024 is " + age);
+    }
+}
+
+2. Sam’s mark in Maths is 94, Physics is 95 and Chemistry is 96 out of 100. Find the average percent mark in PCM
+
+I/P => NONE
+
+O/P => Sam’s average mark in PCM is ___
+
+public class AverageMarks {
+    public static void main(String[] args) {
+        int maths = 94;
+        int physics = 95;
+        int chemistry = 96;
+
+        double average = (maths + physics + chemistry) / 3.0;
+
+        System.out.println("Sam's average mark in PCM is " + average + "%");
+    }
+}
+
+3. Create a program to convert the distance of 10.8 kilometers to miles.
+
+Hint: 1 km = 1.6 miles
+
+I/P => NONE
+
+O/P => The distance ___ km in miles is ___
+
+Solution note: The original hint reverses the conversion. The solution uses the approximate relation 1 mile = 1.6 km, consistent with question 8.
+
+public class KilometersToMiles {
+    public static void main(String[] args) {
+        double km = 10.8;
+        // Approximate conversion: 1 mile = 1.6 km.
+        double miles = km / 1.6;
+
+        System.out.println("The distance " + km
+                + " km in miles is " + miles);
+    }
+}
+
+4. Create a program to calculate the profit and loss in number and percentage based on the cost price of INR 129 and the selling price of INR 191.
+
+Hint =>
+1. Use a single print statement to display multiline text and variables.
+2. Profit = selling price - cost price
+3. Profit Percentage = profit / cost price * 100
+
+I/P => NONE
+
+O/P =>
+The Cost Price is INR ___ and Selling Price is INR ___
+
+The Profit is INR ___ and the Profit Percentage is ___
+
+public class ProfitCalculator {
+    public static void main(String[] args) {
+        double costPrice = 129;
+        double sellingPrice = 191;
+
+        double profit = sellingPrice - costPrice;
+        double profitPercentage = (profit / costPrice) * 100;
+
+        System.out.printf(
+            "The Cost Price is INR %.2f and Selling Price is INR %.2f\n"
+            + "The Profit is INR %.2f and the Profit Percentage is %.2f%%",
+            costPrice, sellingPrice, profit, profitPercentage
+        );
+    }
+}
+
+5. Suppose you have to divide 14 pens among 3 students equally. Write a program to find how many pens each student will get if the pens must be divided equally. Also, find the remaining non-distributed pens.
+
+Hint =>
+1. Use Modulus Operator (%) to find the reminder.
+2. Use Division Operator to find the Quantity of pens
+
+I/P => NONE
+
+O/P => The Pen Per Student is ___ and the remaining pen not distributed is ___
+
+public class PenDistribution {
+    public static void main(String[] args) {
+        int pens = 14;
+        int students = 3;
+
+        int pensPerStudent = pens / students;
+        int remainingPens = pens % students;
+
+        System.out.println("The Pen Per Student is " + pensPerStudent
+                + " and the remaining pen not distributed is "
+                + remainingPens);
+    }
+}
+
+6. The University is charging the student a fee of INR 125000 for the course. The University is willing to offer a discount of 10%. Write a program to find the discounted amount and discounted price the student will pay for the course.
+
+Hint =>
+1. Create a variable named fee and assign 125000 to it.
+2. Create another variable discountPercent and assign 10 to it.
+3. Compute discount and assign it to the discount variable.
+4. Compute and print the fee you have to pay by subtracting the discount from the fee.
+
+O/P => The discount amount is INR ___ and final discounted fee is INR ___
+
+public class UniversityDiscount {
+    public static void main(String[] args) {
+        double fee = 125000;
+        double discountPercent = 10;
+
+        double discount = fee * discountPercent / 100;
+        double finalFee = fee - discount;
+
+        System.out.println("The discount amount is INR " + discount
+                + " and final discounted fee is INR " + finalFee);
+    }
+}
+
+7. Write a Program to compute the volume of Earth in km^3 and miles^3
+
+Hint => Volume of a Sphere is (4/3) * pi * r^3 and radius of earth is 6378 km
+
+O/P => The volume of earth in cubic kilometers is ____ and cubic miles is ____
+
+public class EarthVolume {
+    public static void main(String[] args) {
+        double radius = 6378;
+
+        double volumeKm = (4.0 / 3) * Math.PI * Math.pow(radius, 3);
+        double volumeMiles = volumeKm / Math.pow(1.6, 3);
+
+        System.out.printf(
+            "The volume of earth in cubic kilometers is %.2f "
+            + "and cubic miles is %.2f",
+            volumeKm, volumeMiles
+        );
+    }
+}
+
+8. Create a program to convert distance in kilometers to miles.
+
+Hint =>
+1. Create a variable km and assign type as double as in double km;
+2. Create Scanner Object to take user input from Standard Input that is the Keyboard as in Scanner input = new Scanner(System.in);
+3. Use Scanner Object to take user input for km as in km = input.nextInt();
+4. Use 1 mile = 1.6 km formulae to calculate miles and show the output
+
+I/P => km
+
+O/P => The total miles is ___ mile for the given ___ km
+
+Solution note: nextDouble() is used instead of nextInt() to accept decimal distances.
+
+import java.util.Scanner;
+
+public class DistanceConversion {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter distance in kilometers: ");
+        double km = input.nextDouble();
+
+        double miles = km / 1.6;
+
+        System.out.println("The total miles is " + miles
+                + " mile for the given " + km + " km");
+
+        input.close();
+    }
+}
+
+9. Write a new program similar to the program # 6 but take user input for Student Fee and University Discount
+
+Hint =>
+1. Create a variable named fee and take user input for fee.
+2. Create another variable discountPercent and take user input.
+3. Compute the discount and assign it to the discount variable.
+4. Compute and print the fee you have to pay by subtracting the discount from the fee.
+
+I/P => fee, discountPrecent
+
+O/P => The discount amount is INR ___ and final discounted fee is INR ___
+
+import java.util.Scanner;
+
+public class StudentDiscount {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter student fee: ");
+        double fee = input.nextDouble();
+
+        System.out.print("Enter discount percentage: ");
+        double discountPercent = input.nextDouble();
+
+        double discount = fee * discountPercent / 100;
+        double finalFee = fee - discount;
+
+        System.out.println("The discount amount is INR " + discount
+                + " and final discounted fee is INR " + finalFee);
+
+        input.close();
+    }
+}
+
+10. Write a program that takes your height in centimeters and converts it into feet and inches
+
+Hint => 1 foot = 12 inches and 1 inch = 2.54 cm
+
+I/P => height
+
+O/P => Your Height in cm is ___ while in feet is ___ and inches is ___
+
+import java.util.Scanner;
+
+public class HeightConversion {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter height in centimeters: ");
+        double height = input.nextDouble();
+
+        double totalInches = height / 2.54;
+        int feet = (int) (totalInches / 12);
+        double inches = totalInches % 12;
+
+        System.out.printf(
+            "Your Height in cm is %.2f while in feet is %d "
+            + "and inches is %.2f",
+            height, feet, inches
+        );
+
+        input.close();
+    }
+}
+
+11. Write a program to create a basic calculator that can perform addition, subtraction, multiplication, and division. The program should ask for two numbers (floating point) and perform all the operations
+
+Hint =>
+1. Create a variable number1 and number 2 and take user inputs.
+2. Perform Arithmetic Operations of addition, subtraction, multiplication and division and assign the result to a variable and finally print the result
+
+I/P => number1, number2
+
+O/P => The addition, subtraction, multiplication and division value of 2 numbers ___ and ___ is ___, ___, ___, and ___
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        double number1 = input.nextDouble();
+
+        System.out.print("Enter second number: ");
+        double number2 = input.nextDouble();
+
+        double addition = number1 + number2;
+        double subtraction = number1 - number2;
+        double multiplication = number1 * number2;
+        // Assume the second number is nonzero.
+        double division = number1 / number2;
+
+        System.out.println(
+            "The addition, subtraction, multiplication and division "
+            + "value of 2 numbers " + number1 + " and " + number2
+            + " is " + addition + ", " + subtraction + ", "
+            + multiplication + ", and " + division
+        );
+
+        input.close();
+    }
+}
+
+10. Write a program that takes the base and height to find area of a triangle in square inches and square centimeters
+
+Hint => Area of a Triangle is ½ * base * height
+
+I/P => base, height
+
+O/P => Your Height in cm is ___ while in feet is ___ and inches is ___
+
+Solution note: The base and height are assumed to be in centimeters. The original output line is unrelated to the triangle; the solution prints both requested areas.
+
+import java.util.Scanner;
+
+public class TriangleArea {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter base in cm: ");
+        double base = input.nextDouble();
+
+        System.out.print("Enter height in cm: ");
+        double height = input.nextDouble();
+
+        double areaCm = 0.5 * base * height;
+        double areaInches = areaCm / (2.54 * 2.54);
+
+        System.out.printf(
+            "The area of the triangle is %.2f square cm "
+            + "and %.2f square inches",
+            areaCm, areaInches
+        );
+
+        input.close();
+    }
+}
+
+11. Write a program to find the side of the square whose parameter you read from user
+
+Hint => Perimeter of Square is 4 times side
+
+I/P => perimeter
+
+O/P => The length of the side is ___ whose perimeter is ____
+
+Solution note: The question's word 'parameter' is interpreted as 'perimeter'.
+
+import java.util.Scanner;
+
+public class SquareSide {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter perimeter of square: ");
+        double perimeter = input.nextDouble();
+
+        double side = perimeter / 4;
+
+        System.out.println("The length of the side is " + side
+                + " whose perimeter is " + perimeter);
+
+        input.close();
+    }
+}
+
+12. Write a program the find the distance in yards and miles for the distance provided by user in feets
+
+Hint => 1 mile = 1760 yards and 1 yard is 3 feet
+
+I/P => distanceInFeet
+
+O/P => Your Height in cm is ___ while in feet is ___ and inches is ___
+
+Solution note: The original output line is unrelated to this conversion; the solution prints the distance in feet, yards and miles.
+
+import java.util.Scanner;
+
+public class FeetConversion {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter distance in feet: ");
+        double distanceInFeet = input.nextDouble();
+
+        double yards = distanceInFeet / 3;
+        double miles = yards / 1760;
+
+        System.out.println("The distance in feet is " + distanceInFeet
+                + ", in yards is " + yards
+                + " and in miles is " + miles);
+
+        input.close();
+    }
+}
+
+15. Write a program to input the unit price of an item and the quantity to be bought. Then, calculate the total price.
+
+Hint => NA
+
+I/P => unitPrice, quantity
+
+O/P => The total purchase price is INR ___ if the quantity ___ and unit price is INR ___
+
+import java.util.Scanner;
+
+public class PurchasePrice {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter unit price: ");
+        double unitPrice = input.nextDouble();
+
+        System.out.print("Enter quantity: ");
+        int quantity = input.nextInt();
+
+        double totalPrice = unitPrice * quantity;
+
+        System.out.println("The total purchase price is INR " + totalPrice
+                + " if the quantity is " + quantity
+                + " and unit price is INR " + unitPrice);
+
+        input.close();
+    }
+}
+
+16. Create a program to find the maximum number of handshakes among N number of students.
+
+Hint =>
+1. Get integer input for numberOfStudents variable.
+2. Use the combination = (n * (n - 1)) / 2 formula to calculate the maximum number of possible handshakes.
+3. Display the number of possible handshakes.
+
+import java.util.Scanner;
+
+public class HandshakeCalculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter number of students: ");
+        int numberOfStudents = input.nextInt();
+
+        long handshakes = (long) numberOfStudents
+                          * (numberOfStudents - 1) / 2;
+
+        System.out.println("The maximum number of possible handshakes is "
+                + handshakes);
+
+        input.close();
+    }
+}
