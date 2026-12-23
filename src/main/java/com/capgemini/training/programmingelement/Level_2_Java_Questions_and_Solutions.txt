@@ -1,0 +1,383 @@
+Level 2 Practice Programs
+
+1. Write a program to take 2 numbers and print their quotient and reminder
+
+Hint => Use division operator (/) for quotient and moduli operator (%) for reminder
+
+I/P => number1, number2
+
+O/P => The Quotient is ___ and Reminder is ___ of two number ___ and ___
+
+import java.util.Scanner;
+
+public class QuotientAndRemainder {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int number1 = input.nextInt();
+        int number2 = input.nextInt();
+
+        // Assume number2 is nonzero.
+        int quotient = number1 / number2;
+        int remainder = number1 % number2;
+
+        System.out.println("The Quotient is " + quotient
+                + " and Reminder is " + remainder + " of two number "
+                + number1 + " and " + number2);
+
+        input.close();
+    }
+}
+
+
+2. Write an IntOperation program by taking a, b, and c as input values and print the following integer operations a + b *c, a * b + c, c + a / b, and a % b + c. Please also understand the precedence of the operators.
+
+Hint =>
+1. Create variables a, b, c of int data type.
+2. Take user input for a, b, and c.
+3. Compute 3 integer operations and assign result to a variable
+4. Finally print the result and try to understand operator precedence.
+
+I/P => fee, discountPrecent
+
+O/P => The results of Int Operations are —-, -—, and —-
+
+Solution note: The question lists four operations, so the program takes a, b and c and prints all four results. Multiplication, division and modulus have higher precedence than addition.
+
+import java.util.Scanner;
+
+public class IntOperation {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int a = input.nextInt();
+        int b = input.nextInt();
+        int c = input.nextInt();
+
+        // Assume b is nonzero.
+        int result1 = a + b * c;
+        int result2 = a * b + c;
+        int result3 = c + a / b;
+        int result4 = a % b + c;
+
+        System.out.println("The results of Int Operations are "
+                + result1 + ", " + result2 + ", "
+                + result3 + ", and " + result4);
+
+        input.close();
+    }
+}
+
+
+3. Similarly, write the DoubleOpt program by taking double values and doing the same operations.
+
+import java.util.Scanner;
+
+public class DoubleOpt {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double a = input.nextDouble();
+        double b = input.nextDouble();
+        double c = input.nextDouble();
+
+        // Assume b is nonzero.
+        double result1 = a + b * c;
+        double result2 = a * b + c;
+        double result3 = c + a / b;
+        double result4 = a % b + c;
+
+        System.out.println("The results of Double Operations are "
+                + result1 + ", " + result2 + ", "
+                + result3 + ", and " + result4);
+
+        input.close();
+    }
+}
+
+
+4. Write a TemperaturConversion program, given the temperature in Celsius as input outputs the temperature in Fahrenheit
+
+Hint =>
+1. Create a celsius variable and take the temperature as user input
+2. Use the Formulae Celsius to Fahrenheit: (°C × 9/5) + 32 = °F and assign to farenheitResult and print the result
+
+I/P => celcius
+
+O/P => The ____ celsius is _____ fahrenheit
+
+import java.util.Scanner;
+
+public class CelsiusToFahrenheit {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double celsius = input.nextDouble();
+
+        double fahrenheitResult = (celsius * 9.0 / 5.0) + 32;
+
+        System.out.println("The " + celsius + " celsius is "
+                + fahrenheitResult + " fahrenheit");
+
+        input.close();
+    }
+}
+
+
+5. Write a TemperaturConversion program, given the temperature in Fahrenheit as input outputs the temperature in Celsius
+
+Hint =>
+3. Create a fahrenheit variable and take the user's input
+4. User the formulae to convert Fahrenheit to Celsius: (°F − 32) x 5/9 = °C and assign the result to celsiusResult and print the result
+
+I/P => fahrenheit
+
+O/P => The ____ fahrenheit is _____ celsius
+
+import java.util.Scanner;
+
+public class FahrenheitToCelsius {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double fahrenheit = input.nextDouble();
+
+        double celsiusResult = (fahrenheit - 32) * 5.0 / 9.0;
+
+        System.out.println("The " + fahrenheit + " fahrenheit is "
+                + celsiusResult + " celsius");
+
+        input.close();
+    }
+}
+
+
+6. Create a program to find the total income of a person by taking salary and bonus from user
+
+Hint =>
+1. Create a variable named salary and take user input.
+2. Create another variable bonus and take user input.
+3. Compute income by adding salary and bonus and print the result
+
+I/P => salary, bonus
+
+O/P => The salary is INR ___ and bonus is INR ___. Hence Total Income is INR ___
+
+import java.util.Scanner;
+
+public class TotalIncome {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double salary = input.nextDouble();
+        double bonus = input.nextDouble();
+
+        double income = salary + bonus;
+
+        System.out.println("The salary is INR " + salary
+                + " and bonus is INR " + bonus
+                + ". Hence Total Income is INR " + income);
+
+        input.close();
+    }
+}
+
+
+7. Create a program to swap two numbers
+
+Hint =>
+1. Create a variable number1 and take user input.
+2. Create a variable number2 and take user input.
+3. Swap number1 and number2 and print the swapped output
+
+I/P => number1, number2
+
+O/P => The swapped numbers are ___ and ___
+
+import java.util.Scanner;
+
+public class SwapNumbers {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int number1 = input.nextInt();
+        int number2 = input.nextInt();
+
+        int temp = number1;
+        number1 = number2;
+        number2 = temp;
+
+        System.out.println("The swapped numbers are "
+                + number1 + " and " + number2);
+
+        input.close();
+    }
+}
+
+
+8. Rewrite the Sample Program 2 with user inputs
+
+Hint =>
+1. Create variables and take user inputs for name, fromCity, viaCity, toCity
+2. Create variables and take user inputs for distances fromToVia and viaToFinalCity in Miles
+3. Create Variables and take time taken
+4. Finally, print the result and try to understand operator precedence.
+
+I/P => fee, discountPrecent
+
+O/P => The results of Int Operations are ___, ___, and ___
+
+Solution note: Sample Program 2 was not provided, and the original I/P and O/P lines are unrelated to the travel details. This solution follows the hints, assuming the travel time is entered in hours for each leg, and calculates total distance and total travel time.
+
+import java.util.Scanner;
+
+public class TravelDetails {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        String name = input.nextLine();
+        String fromCity = input.nextLine();
+        String viaCity = input.nextLine();
+        String toCity = input.nextLine();
+
+        double fromToVia = input.nextDouble();
+        double viaToFinalCity = input.nextDouble();
+
+        double timeFromToVia = input.nextDouble();
+        double timeViaToFinalCity = input.nextDouble();
+
+        double totalDistance = fromToVia + viaToFinalCity;
+        double totalTime = timeFromToVia + timeViaToFinalCity;
+
+        System.out.println(name + " travelled from " + fromCity
+                + " to " + toCity + " via " + viaCity
+                + ". The total distance is " + totalDistance
+                + " miles and the total time taken is "
+                + totalTime + " hours.");
+
+        input.close();
+    }
+}
+
+
+9. An athlete runs in a triangular park with sides provided as input by the user in meters. If the athlete wants to complete a 5 km run, then how many rounds must the athlete complete
+
+Hint => The perimeter of a triangle is the addition of all sides and rounds is distance/perimeter
+
+I/P => side1, side2, side3
+
+O/P => The total number of rounds the athlete will run is ___ to complete 5 km
+
+import java.util.Scanner;
+
+public class AthleteRounds {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double side1 = input.nextDouble();
+        double side2 = input.nextDouble();
+        double side3 = input.nextDouble();
+
+        double perimeter = side1 + side2 + side3;
+
+        double rounds = 5000.0 / perimeter;
+
+        System.out.println("The total number of rounds the athlete will run is "
+                + rounds + " to complete 5 km");
+
+        input.close();
+    }
+}
+
+Note: The solution assumes valid positive triangle sides and allows partial rounds to reach exactly 5 km. If only full rounds are allowed, use Math.ceil(rounds) for the minimum number needed to cover at least 5 km.
+
+
+10. Create a program to divide N number of chocolates among M children.
+
+Hint =>
+1. Get an integer value from user for the numberOfchocolates and numberOfChildren.
+2. Find the number of chocolates each child gets and number of remaining chocolates
+3. Display the results
+
+I/P => numberOfchocolates, numberOfChildren
+
+O/P => The number of chocolates each child gets is ___ and the number of remaining chocolates are ___
+
+import java.util.Scanner;
+
+public class ChocolateDistribution {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int numberOfChocolates = input.nextInt();
+        int numberOfChildren = input.nextInt();
+
+        // Assume numberOfChildren is positive.
+        int chocolatesPerChild = numberOfChocolates / numberOfChildren;
+        int remainingChocolates = numberOfChocolates % numberOfChildren;
+
+        System.out.println("The number of chocolates each child gets is "
+                + chocolatesPerChild + " and the number of remaining chocolates are "
+                + remainingChocolates);
+
+        input.close();
+    }
+}
+
+
+11. Write a program to input the Principal, Rate, and Time values and calculate Simple Interest.
+
+Hint => Simple Interest = Principal * Rate * Time / 100
+
+I/P => principal, rate, time
+
+O/P => The Simple Interest is ___ for Principal ___, Rate of Interest ___ and Time ___
+
+import java.util.Scanner;
+
+public class SimpleInterest {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double principal = input.nextDouble();
+        double rate = input.nextDouble();
+        double time = input.nextDouble();
+
+        double simpleInterest = principal * rate * time / 100;
+
+        System.out.println("The Simple Interest is " + simpleInterest
+                + " for Principal " + principal
+                + ", Rate of Interest " + rate
+                + " and Time " + time);
+
+        input.close();
+    }
+}
+
+
+12. Create a program to convert weight in pounds to kilograms.
+
+Hint => 1 pound = 2.2 kg
+
+I/P => weight
+
+O/P => The weight of the person in pound is ___ and in kg is ___
+
+Solution note: The conversion in the hint is reversed. Approximately 1 kg = 2.2 pounds, so divide pounds by 2.2 to find kilograms.
+
+import java.util.Scanner;
+
+public class PoundsToKilograms {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double weight = input.nextDouble();
+
+        double weightInKg = weight / 2.2;
+
+        System.out.println("The weight of the person in pound is "
+                + weight + " and in kg is " + weightInKg);
+
+        input.close();
+    }
+}
