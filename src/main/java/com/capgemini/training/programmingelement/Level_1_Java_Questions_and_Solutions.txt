@@ -1,8 +1,4 @@
-LEVEL 1 PRACTICE PROGRAMS - ORIGINAL QUESTIONS AND JAVA SOLUTIONS
-
-Each original question is followed by its complete Java solution.
-The original question numbering, including repeated numbers, is retained.
-Save each program in a separate .java file using its class name.
+LEVEL 1 PRACTICE PROGRAMS 
 
 1. Write a program to find the age of Harry if the birth year is 2000. Assume the Current Year is 2024
 
